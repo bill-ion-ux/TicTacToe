@@ -1,0 +1,20 @@
+#gameContainer{
+    font-family: sans-serif;
+    font-size: 40px;
+    text-align: center;
+}
+#cellContainer{
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    width: 225px;
+    margin: auto;
+}
+.cell{
+    font-family: "permanent marker", cursive;
+    border: 2px solid;
+    width: 75px;
+    height: 75px;
+    box-shadow: 0 0 0 2px;
+    line-height: 75px;
+    cursor: pointer;
+}
